@@ -5,3 +5,7 @@ __pycache__/
 .ruff_cache/
 .env
 .vscode/
+
+# Artefatos gerados pelo notebook (cópias versionadas ficam em api/)
+notebook/*.pkl
+notebook/*.csv
