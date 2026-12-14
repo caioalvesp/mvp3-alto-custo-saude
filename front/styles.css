@@ -1,0 +1,159 @@
+/* Paleta e tipografia reaproveitadas do GameLog (MVP1) */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #202B3D;
+  color: #F8FAFC;
+  min-height: 100vh;
+}
+
+.title {
+  background-color: #0F172A;
+  border-bottom: 1px solid rgba(124, 58, 237, 0.3);
+  padding: 16px 0;
+  text-align: center;
+}
+
+.title h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.container {
+  max-width: 480px;
+  margin: 32px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.intro,
+.aviso {
+  color: #CBD5E1;
+  line-height: 1.5;
+}
+
+.aviso {
+  font-size: 0.8rem;
+  color: #94A3B8;
+}
+
+.card {
+  background-color: #0F172A;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+input[type="number"] {
+  background-color: #202B3D;
+  color: #F8FAFC;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font: inherit;
+  margin-bottom: 8px;
+}
+
+input[type="number"]:focus {
+  outline: none;
+  border-color: #7C3AED;
+}
+
+fieldset {
+  border: none;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin: 4px 0 12px;
+}
+
+legend {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.opcao {
+  font-weight: 400;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.opcao input {
+  accent-color: #7C3AED;
+}
+
+.addBtn {
+  background-color: #7C3AED;
+  color: #F8FAFC;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.addBtn:hover {
+  background-color: #6D28D9;
+}
+
+.addBtn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.resultado {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.resultado strong {
+  font-size: 1.5rem;
+}
+
+.resultado.alto-custo {
+  border-color: #F87171;
+}
+
+.resultado.alto-custo strong {
+  color: #F87171;
+}
+
+.resultado.nao-alto-custo {
+  border-color: #34D399;
+}
+
+.resultado.nao-alto-custo strong {
+  color: #34D399;
+}
+
+.resultado.erro {
+  border-color: #FBBF24;
+  color: #FBBF24;
+  text-align: left;
+  font-size: 0.95rem;
+}
