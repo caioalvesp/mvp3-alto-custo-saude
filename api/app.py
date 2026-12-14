@@ -14,7 +14,6 @@ CORS(app)
 documentacao_tag = Tag(name="Documentação", description="Documentação da API: Swagger, Redoc ou RapiDoc")
 predicao_tag = Tag(name="Predição", description="Classificação de beneficiários com o modelo embarcado")
 
-# O modelo é carregado uma única vez, na inicialização da API
 modelo = Modelo()
 modelo_treinado = modelo.carregar_modelo(CAMINHO_MODELO)
 

@@ -1,5 +1,3 @@
-"""Testes da rota de predição: integração da API com o modelo embarcado."""
-
 import pytest
 
 from app import app

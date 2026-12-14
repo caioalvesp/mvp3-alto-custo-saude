@@ -1,14 +1,7 @@
-// Endereço da API (back-end Flask rodando localmente)
 const API_URL = 'http://127.0.0.1:5000';
 
-// Nomes amigáveis dos campos, para as mensagens de erro de validação
 const NOMES_CAMPOS = { idade: 'Idade', imc: 'IMC', filhos: 'Número de filhos', fumante: 'Fumante' };
 
-/*
-  --------------------------------------------------------------------------------------
-  Envia os dados do formulário para a rota POST /predicao e devolve a resposta da API
-  --------------------------------------------------------------------------------------
-*/
 const postPredicao = async () => {
   const formData = new FormData();
 
@@ -28,11 +21,6 @@ const postPredicao = async () => {
   return { status: resposta.status, corpo: await resposta.json() };
 };
 
-/*
-  --------------------------------------------------------------------------------------
-  Exibe o resultado da predição ou as mensagens de erro de validação
-  --------------------------------------------------------------------------------------
-*/
 const mostrarResultado = ({ status, corpo }) => {
   const resultado = document.getElementById('resultado');
   resultado.hidden = false;
@@ -43,7 +31,6 @@ const mostrarResultado = ({ status, corpo }) => {
     return;
   }
 
-  // Erro 422: a API devolve a lista de campos inválidos (validação Pydantic)
   resultado.className = 'card resultado erro';
   const erros = Array.isArray(corpo)
     ? corpo.map((erro) => `${NOMES_CAMPOS[erro.loc[0]] || erro.loc[0]}: valor inválido ou fora da faixa permitida`)
@@ -51,11 +38,6 @@ const mostrarResultado = ({ status, corpo }) => {
   resultado.innerHTML = `<strong>Verifique os dados</strong><ul>${erros.map((e) => `<li>${e}</li>`).join('')}</ul>`;
 };
 
-/*
-  --------------------------------------------------------------------------------------
-  Trata o envio do formulário
-  --------------------------------------------------------------------------------------
-*/
 const prever = async (evento) => {
   evento.preventDefault();
   const botao = document.getElementById('btnPrever');
